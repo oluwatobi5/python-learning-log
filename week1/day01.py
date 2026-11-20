@@ -2,8 +2,8 @@
 
 name = "Praise Ajagbe"
 department = "Computer Science"
-level = "300"
-target_CGPA = "4.7"
+level = 300
+target_CGPA = 4.7
 
 print("=" * 40)
 print("Name:", name)

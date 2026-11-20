@@ -31,12 +31,14 @@ if code == "*123#":
         if plan_choice == "1" and balance >= 350:
             balance -= 350
             print("You have successfully purchased 1GB")
+
         elif plan_choice == "2" and balance >= 600:
             balance -= 600
             print("You have successfully purchased 2.5GB")
         else:
             print("You must pick a valid plan and your balance should be greater than the price of the plan.")
-            print(f"Current Balance: ₦{balance:.2f}")
+        
+        print(f"Current Balance: ₦{balance:.2f}")    
 
     # For borrowing airtime
     elif choice == "3":
@@ -45,3 +47,5 @@ if code == "*123#":
 
     else:
         print(f"{choice} is an invalid choice.")
+else:
+    print(f"{code} is an invalid USSD code.")
